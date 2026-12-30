@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 144" width="1120" height="144">
+<title>Sample volleyball match, fifth set. Falcons lead Titans 14 to 12 at match point.</title>
+<rect width="1120" height="144" rx="14" fill="#09172b"/>
+<path d="M0 132L60 12H86L26 132ZM1034 132L1094 12H1120L1060 132Z" fill="#16cafa" opacity=".22"/>
+<g font-family="Arial, sans-serif" text-anchor="middle" font-weight="bold">
+<text x="560" y="32" font-size="18" fill="#92b5dd" letter-spacing="3">VOLLEYBALL   /   SAMPLE MATCH   /   SET 05</text>
+<text x="244" y="91" fill="#fff" font-size="36">FALCONS</text><text x="876" y="91" fill="#fff" font-size="36">TITANS</text>
+<text x="560" y="98" font-size="70" fill="#29f1cc"> <tspan x="479">14</tspan><tspan x="560" y="89" font-size="42" fill="#94a4bf">–</tspan><tspan x="641" y="98" fill="#fff">12</tspan></text>
+<text x="560" y="129" font-size="18" fill="#29f1cc" letter-spacing="3">MATCH POINT</text>
+</g></svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="747" height="40" viewBox="0 0 747 40" fill="#fff" font-family="monospace" font-size="16" font-weight="700" text-anchor="middle">
+<rect x="0" width="79" height="40" fill="#354055"/><text x="39.5" y="26">TEAM</text><rect x="79" width="134" height="40" fill="#185abd"/><text x="146" y="26">4 MEMBERS</text>
+<rect x="223" width="112" height="40" fill="#354055"/><text x="279" y="26">BACKLOG</text><rect x="335" width="145" height="40" fill="#6337ae"/><text x="407.5" y="26">100 ISSUES</text>
+<rect x="490" width="79" height="40" fill="#354055"/><text x="529.5" y="26">PLAN</text><rect x="569" width="178" height="40" fill="#007466"/><text x="658" y="26">12 MILESTONES</text>
+</svg>

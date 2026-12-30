@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="703" height="40" viewBox="0 0 703 40" fill="#fff" font-family="monospace" font-size="16" font-weight="700" text-anchor="middle">
+<rect x="0" width="68" height="40" fill="#354055"/><text x="34" y="26">WEB</text><rect x="68" width="167" height="40" fill="#076a91"/><text x="151.5" y="26">REACT + VITE</text>
+<rect x="245" width="123" height="40" fill="#354055"/><text x="306.5" y="26">LANGUAGE</text><rect x="368" width="145" height="40" fill="#185abd"/><text x="440.5" y="26">TYPESCRIPT</text>
+<rect x="523" width="57" height="40" fill="#354055"/><text x="551.5" y="26">UI</text><rect x="580" width="123" height="40" fill="#007466"/><text x="641.5" y="26">TAILWIND</text>
+</svg>

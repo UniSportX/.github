@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="294" viewBox="0 0 1200 294" role="img" aria-labelledby="title">
+<title id="title">UniSportX | Frontend · Player workspaces and live scores</title>
+<defs>
+  <linearGradient id="night" x2="1" y2=".45"><stop stop-color="#061023"/><stop offset=".55" stop-color="#102751"/><stop offset="1" stop-color="#033746"/></linearGradient>
+  <linearGradient id="a"><stop stop-color="#0bbcff"/><stop offset="1" stop-color="#29f1cc"/></linearGradient>
+  <pattern id="net" width="20" height="20" patternUnits="userSpaceOnUse" patternTransform="skewX(-19)"><path d="M0 20V0H20" fill="none" stroke="#8ccfed" stroke-width="1" opacity=".2"/></pattern>
+  <style>@media(prefers-reduced-motion:no-preference){.arc{animation:serve 8s linear infinite}@keyframes serve{to{stroke-dashoffset:-260}}}</style>
+</defs>
+<rect width="1200" height="294" fill="url(#night)"/>
+<path d="M0 0H320L190 294H0ZM1200 0h-160L900 294h300Z" fill="url(#net)"/>
+<path d="M-80 304Q210 -20 439 32M770 280Q1090 292 1230 38" stroke="#16bbee" opacity=".25" fill="none" stroke-width="2"/>
+<path d="M-85 298Q110 72 360 38M838 287Q1090 250 1210 20" class="arc" stroke="url(#a)" stroke-dasharray="44 216" stroke-width="4" fill="none"/>
+<g fill="none" stroke="#34e5d1" stroke-width="3" opacity=".36" transform="translate(1133 80) rotate(24)"><circle r="151"/><g id="seam"><path d="M0 0Q35 -65 -26 -149M0 0Q-80 -20 -148 26M-135 -68Q-58 -106 7 -50"/></g><use href="#seam" transform="rotate(120)"/><use href="#seam" transform="rotate(240)"/></g>
+<g transform="translate(607 0) skewX(-9)" fill="url(#a)"><path d="M-50 36h20l-8 16h-20ZM-20 36h50l-8 16h-50ZM40 36h20l-8 16h-20Z"/></g>
+<g text-anchor="middle" fill="#f6faff" font-family="Arial,DejaVu Sans,sans-serif" font-weight="bold">
+<text x="600" y="163" font-style="italic" font-size="116" letter-spacing="-5">UNISPORT<tspan fill="#29f1cc">X</tspan></text>
+<text x="600" y="214" font-size="28" fill="#cae7ff">Frontend · Player workspaces and live scores</text>
+</g>
+<path d="M0 239Q330 201 716 254T1200 185V294H0Z" fill="#050e20" opacity=".62"/>
+<path d="M0 270Q400 315 1200 223V294H0Z" fill="#071326"/>
+<path d="M0 290H1200" stroke="url(#a)" stroke-width="8"/>
+</svg>

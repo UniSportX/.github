@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="681" height="40" viewBox="0 0 681 40" fill="#fff" font-family="monospace" font-size="16" font-weight="700" text-anchor="middle">
+<rect x="0" width="68" height="40" fill="#354055"/><text x="34" y="26">API</text><rect x="68" width="101" height="40" fill="#b51c49"/><text x="118.5" y="26">NESTJS</text>
+<rect x="179" width="79" height="40" fill="#354055"/><text x="218.5" y="26">DATA</text><rect x="258" width="145" height="40" fill="#2056a1"/><text x="330.5" y="26">POSTGRESQL</text>
+<rect x="413" width="79" height="40" fill="#354055"/><text x="452.5" y="26">JOBS</text><rect x="492" width="189" height="40" fill="#006f69"/><text x="586.5" y="26">REDIS + BULLMQ</text>
+</svg>
